@@ -10,7 +10,7 @@
 - 🤖 Building **AI-powered apps** with React, TypeScript, Express and the Gemini API.
 - 🗄️ Comfortable with relational schema design, complex SQL queries, API integrations and containerised workflows (Docker, Kubernetes).
 - 🧩 I practise problem-solving on [LeetCode](https://leetcode.com/u/kishan-jangid/).
-- 🌐 Portfolio: [kishan-jangid.vercel.app](https://kishan-jangid.vercel.app)
+- 🌐 Portfolio: [kishan-jangid-portfolio.vercel.app](https://kishan-jangid-portfolio.vercel.app)
 - 🏆 2nd Prize in Code Craft (C programming competition) · Dean's List for Academic Excellence.
 
 ## 🚀 Featured Projects
@@ -25,12 +25,6 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=kishanjangid5&theme=nightowl&hide_border=true&cache_seconds=86400" alt="kishanjangid5's GitHub Streak"  />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=kishanjangid5&theme=github-dark&mode=dark" alt="Kishan Jangid's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kishanjangid5&theme=github-dark&mode=dark" alt="kishanjangid5's Activity Graph" />
 </p>
 
 ## 🧠 LeetCode Stats
@@ -58,6 +52,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /></p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/kishanjangid/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://github.com/KishanJangid5" target="_blank"><img src="https://cdn.simpleicons.org/github/888888" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://leetcode.com/u/kishan-jangid/" target="_blank"><img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://kishan-jangid.vercel.app" target="_blank"><img src="https://cdn.simpleicons.org/vercel/888888" alt="Portfolio" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:jangidkishan030@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/kishanjangid/" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://github.com/KishanJangid5" target="_blank"><img src="https://cdn.simpleicons.org/github/888888" alt="GitHub" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://leetcode.com/u/kishan-jangid/" target="_blank"><img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://kishan-jangid-portfolio.vercel.app" target="_blank"><img src="https://cdn.simpleicons.org/vercel/888888" alt="Portfolio" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:jangidkishan030@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <p align="center"><sub>Kishan Jangid</sub></p>
